@@ -1,0 +1,1 @@
+The Employee Management System is developed using Core Java. It allows users to add, view, update, delete, and search employee records. The project uses object-oriented programming concepts and provides a simple menu-driven interface for efficient employee data management. This system helps maintain employee information accurately and demonstrates CRUD operations in Java.
